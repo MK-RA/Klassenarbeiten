@@ -1,8 +1,10 @@
 # Stationenarbeit Deutsch — Klasse 6
 
-## Themen: Fabeln • wörtliche Rede • Groß- und Kleinschreibung • Auslautverhärtung • s-Schreibungen
+## Themen: Wortarten • wörtliche Rede • Groß- und Kleinschreibung • Auslautverhärtung • s-Schreibungen
 
 **Umfang: 4 Stunden (4 × 45 Minuten) • Differenzierung: * Grundanforderung • ** mittlerer Anspruch • *** hoher Anspruch**
+
+**Methodische Grundlage:** „Der Satz der Woche" — die Rechtschreibstrategien und Regeln der Arbeitsblätter werden direkt verwendet (Verlängern, Einzahl bilden, Silben klatschen, Wortarten-Tabelle, Fehlertabelle).
 
 *(Material für die Lehrkraft — Organisationsplan und Lösungen)*
 
@@ -10,7 +12,7 @@
 
 ## 1. Überblick
 
-Die Stationenarbeit umfasst **sechs Stationen**: fünf Übungsstationen zu den eingeführten Themen sowie eine kreative Abschlussstation (Fabelwerkstatt). Die Schülerinnen und Schüler arbeiten in Partner- oder Kleingruppen und wählen innerhalb jeder Station ihre **Anforderungsebene selbst** (Selbstdifferenzierung):
+Die Stationenarbeit umfasst **sechs Stationen**: fünf Übungsstationen zu den eingeführten Themen sowie eine Abschlussstation („Satz der Woche" – Werkstatt). Die Schülerinnen und Schüler arbeiten in Partner- oder Kleingruppen und wählen innerhalb jeder Station ihre **Anforderungsebene selbst** (Selbstdifferenzierung):
 
 | Zeichen | Ebene | Beschreibung |
 |---|---|---|
@@ -22,10 +24,10 @@ Die Stationenarbeit umfasst **sechs Stationen**: fünf Übungsstationen zu den e
 
 | Stunde | Ablauf | Material |
 |---|---|---|
-| 1 | Einführung: Merkmale der Fabel (gemeinsam ein Beispiel lesen und besprechen). Danach Station 1 (Fabeln) | Station 1, Stationspass |
+| 1 | Einführung: Wortarten wiederholen (Nomen, Verben, Adjektive, Artikel) an „Der 2. Satz der Woche". Danach Station 1 (Wortarten) | Station 1, Stationspass |
 | 2 | Stationen 2 (wörtliche Rede) und 3 (Groß-/Kleinschreibung) — Gruppen starten versetzt an zwei Stationen | Stationen 2 + 3 |
 | 3 | Stationen 4 (Auslautverhärtung) und 5 (s-Schreibungen) — Gruppen starten versetzt | Stationen 4 + 5 |
-| 4 | Station 6 (Fabelwerkstatt), Fertigstellung offener Aufgaben, Präsentation ausgewählter Fabeln, Reflexion mit dem Stationspass | Station 6, Stationspass |
+| 4 | Station 6 („Satz der Woche" – Werkstatt mit Diktat und Fehlertabelle), Fertigstellung offener Aufgaben, Reflexion mit dem Stationspass | Station 6, Stationspass |
 
 **Organisationstipps:**
 
@@ -33,54 +35,53 @@ Die Stationenarbeit umfasst **sechs Stationen**: fünf Übungsstationen zu den e
 - Jede Gruppe erhält einen **Stationspass** (im Schülermaterial) und trägt dort bearbeitete Ebenen und Punkte ein.
 - Nach jeder Station: **Selbstkontrolle** mit der Lösungskarte, dann Kontrollzeichen der Lehrkraft im Pass.
 - Zeit-Korrent: ca. **20–25 Minuten pro Station**; wer früher fertig ist, wählt die nächsthöhere Ebene.
+- Die **Strategien** der Arbeitsblätter hängen an jeder Station aus: Verlängern • Einzahl bilden • Silben klatschen • Nomen groß • Satzanfang groß.
 
 **Bewertungsvorschlag (Stationspass):** * = 1 Punkt • ** = 2 Punkte • *** = 3 Punkte pro abgezeichnetem Aufgabenblock.
 
 ---
 
-## 2. Lösungen zu Station 1 — Fabeln
+## 2. Lösungen zu Station 1 — Wortarten
 
-**Textgrundlage:** „Die Ameise und die Taube" (nach Äsop; Text im Schülermaterial).
+**a) — Ebene *:** Ordne die Wörter des Satzes nach Wortarten (Satz: „Die Klasse liest eine spannende Geschichte über ein wildes Pferd, das über die heiße Wiese rennt."):
 
-**a) — Ebene *:** Merkmale der Fabel im Text markieren — Erwartung:
-
-- **Tiere als Handlungsträger:** Ameise und Taube (sie denken, planen und sprechen wie Menschen)
-- **Ein Konflikt:** Die Ameise ertrinkt — die Taube rettet sie; später kann die Ameise die Taube vor dem Jäger retten
-- **Eine Lehre (Moral):** Eine gute Tat kommt oft zu einem zurück
-
-**b) — Ebene *:** Moral zuordnen — Lösung: „Hilfst du anderen, so hilft sich das auch dir selbst." gehört zu „Die Ameise und die Taube". Die zweite Moral („Wer schmeichelt, tut das meist aus Eigennutz.") passt zur zweiten Fabel „Der Fuchs und die Krähe".
-
-**c) — Ebene **:** Analyseaufgabe — mögliche erwartete Aussagen:
-
-- Die Ameise ist **dankbar und einfallsreich**, die Taube ist **hilfsbereit und klug** (sie wirft ein Blatt ins Wasser, statt sich zu riskieren).
-- Der **Konflikt** ist zweistufig: Not (Ameise ertrinkt) → Rettung → Gegengefahr (Jäger droht der Taube) → Gegenrettung.
-- Die **Moral** zeigt sich in der Rettung am Schluss: Gutes Handeln lohnt sich auch für den Helfer.
-
-**d) — Ebene ***:** Eigene Fabel — Bewertungsraster:
-
-| Kriterium | Punkte |
+| Wortart | Wörter |
 |---|---|
-| Tiere als Handlungsträger mit menschlichen Eigenschaften | 1 |
-| Klarer Konflikt mit Höhepunkt und Lösung | 2 |
-| Passende Moral (am Ende oder deutlich erkennbar) | 2 |
-| Sprachliche Richtigkeit (Groß-/Kleinschreibung, s-Schreibungen, wörtliche Rede) | 2 |
+| Nomen | die Klasse (die, Einzahl) • eine Geschichte (die, Einzahl) • ein Pferd (das, Einzahl) • die Wiese (die, Einzahl) |
+| Artikel | die (bestimmter Artikel, Einzahl) • eine (unbestimmter Artikel, Einzahl) • ein (unbestimmter Artikel, Einzahl) • das (bestimmter Artikel, Einzahl) |
+| Verben | liest (Grundform: lesen) • rennt (Grundform: rennen) |
+| Adjektive | spannende • wildes • heiße |
+
+**b) — Ebene *:** Einzahl bilden (Satz: „Im Wald leben wilde Tiere, hohe Bäume, finstere Büsche, grüne Gräser, kleine Insekten und ein Einhorn."):
+
+| Mehrzahl | Artikel | Einzahl |
+|---|---|---|
+| die Einhörner | das | das Einhorn |
+| die Tiere | das | das Tier |
+| die Bäume | der | der Baum |
+| die Büsche | der | der Busch |
+| die Gräser | das | das Gras |
+| die Insekten | das | das Insekt |
+
+**c) — Ebene **:** Wortarten in einem eigenen Satz bestimmen — Bewertung: Alle Wörter einer der vier Wortarten zugeordnet; bei Verben die Grundform angegeben; bei Nomen Artikel, Einzahl und Geschlecht notiert.
+
+**d) — Ebene ***:** Eigenen Satz bauen — Bewertung: Der Satz enthält alle vier Wortarten; die Wortarten-Tabelle ist vollständig und richtig ausgefüllt (bei Verben Grundform, bei Nomen Artikel und Einzahl); die Partnerkontrolle ist durchgeführt.
 
 ---
 
 ## 3. Lösungen zu Station 2 — Wörtliche Rede
 
-**a) — Ebene *:** Wörtliche Rede im Text unterstreichen (Text „Der Rabe und der Fuchs" im Schülermaterial) — Erwartung: alle wörtlich gesprochenen Sätze mit Anführungszeichen sind zu markieren, z. B. „Wie schön Sie sind, Herr Rabe!" und „Krah, krah!"
+**a) — Ebene *:** Wörtliche und begleitende Teile markieren (Text „Der Rabe und der Fuchs" im Schülermaterial) — Erwartung: wörtliche Rede z. B. rot unterstrichen („Wie schön Sie sind, Herr Rabe! …" und „Krah, krah!"), Begleitsätze z. B. grün unterstrichen („rief der Fuchs", „Der Rabe öffnete den Schnabel und rief laut:").
 
-**b) — Ebene *:** Anführungszeichen setzen — Lösungen:
+**b) — Ebene **:** Satzzeichen ergänzen und Satz richtig aufschreiben — Lösungen:
 
-1. Lisa sagte: „Ich habe meine Hausaufgaben schon gemacht."
-2. „Kommst du mit auf den Spielplatz?" — fragte Tim.
-3. „Achtung, der Bus fährt gleich los!" — rief die Mutter.
-4. Der Lehrer erklärte: „Morgen beginnt die neue Lektion."
+1. „Ich habe meine Hausaufgaben schon gemacht", sagt Lisa.
+2. „Kommst du mit in das Schwimmbad?", fragt Tim.
+3. Der Lehrer erklärt: „Morgen schreiben wir eine Probe."
 
-**c) — Ebene **:** Begleitsätze ergänzen und Satzzeichen korrigieren — Lösungen:
+**c) — Ebene **:** Begleitsätze ergänzen — Lösungen:
 
-1. „Es regnet heute den ganzen Tag", seufzte Anna. *(nachgestellter Begleitsatz: Komma statt Punkt; Wortanfang klein)*
+1. „Es regnet heute den ganzen Tag", seufzte Anna. *(nachgestellter Begleitsatz: Komma statt Punkt; danach klein weiterschreiben)*
 2. „Wann kommt der nächste Zug?", fragte der Reisende.
 3. „Pass auf, wo du läufst!", rief der Radfahrer.
 
@@ -94,137 +95,190 @@ Die Stationenarbeit umfasst **sechs Stationen**: fünf Übungsstationen zu den e
 
 | Kriterium | Punkte |
 |---|---|
-| Mindestens sechs Sprechzeiten zwischen zwei Fabeltieren | 1 |
+| Mindestens sechs Sprechzeiten zwischen zwei Personen | 1 |
 | Korrekte Anführungszeichen bei jeder wörtlichen Rede | 2 |
 | Begleitsätze in mindestens zwei Positionen (vor, nach oder mittig) | 2 |
 | Frage-/Ausrufezeichen korrekt (bleiben innerhalb der Anführungszeichen, Begleitsatz mit Komma) | 1 |
-| Richtigkeitsschreibung (Groß-/Kleinschreibung, s-Schreibungen) | 1 |
+| Richtigkeitsschreibung (Groß-/Kleinschreibung, s-Schreibung) | 1 |
 
 ---
 
 ## 4. Lösungen zu Station 3 — Groß- und Kleinschreibung
 
-**a) — Ebene *:** Nomen im Mustersatz markieren:
+**Strategien aus „Der Satz der Woche": Satzanfänge schreibt man groß. Nomen schreibt man groß. (Wortarten-Test aus Station 1: der/die/das davor setzen.)**
+
+**a) — Ebene *:** Nomen im Mustersatz markieren und Schreibweise erklären (Schreibweise–Erklärung–Strategie):
+
+| Wort | Erklärung | Strategie |
+|---|---|---|
+| Am | steht nicht am Satzanfang, kein Nomen | klein |
+| Sonntag | Nomen (der Sonntag) | Nomen schreibt man groß. |
 
 > Am **Sonntag** fuhr die **Familie** mit dem **Fahrrad** in den **Wald**.
 
-*(Nachweis mit dem Test: der/die/das davor setzen — alle vier Wörter bestehen den Test.)*
+**b) — Ebene *:** Groß oder klein? — Lösungen (mit Strategie):
 
-**b) — Ebene *:** Groß oder klein? — Lösungen:
+1. Er hat große **Angst**. *(die Angst → Nomen groß)*
+2. Wir gehen am Nachmittag **schwimmen**. *(sie schwimmt — Verb, klein)*
+3. Das ist **recht** so. *(es ist recht — Adjektiv, klein)*
+4. Ich habe **Lust** auf Eis. *(die Lust → Nomen groß)*
+5. Sie sagt immer die **Wahrheit**. *(die Wahrheit → Nomen groß)*
+6. Du musst **lachen**. *(ihr lacht — Verb, klein)*
 
-1. Er hat große **Angst**. *(die Angst → groß)*
-2. Wir gehen am Nachmittag **schwimmen**. *(sie schwimmt → klein)*
-3. Das ist **recht** so. *(es ist recht — Adjektiv → klein)*
-4. Ich habe **Lust** auf Eis. *(die Lust → groß)*
-5. Sie sagt immer die **Wahrheit**. *(die Wahrheit → groß)*
-6. Du musst **lachen**. *(ihr lacht → klein)*
+**c) — Ebene **:** Lückentext groß oder klein — Lösungen mit Wortarten-Test:
 
-**c) — Ebene **:** Lückentext groß oder klein — Lösungen:
-
-1. Im Sommer fahren wir ans **Meer**. *(das Meer)*
-2. Sie kann sehr gut **schwimmen**. *(sie schwimmt)*
-3. Das Kind hat **Angst** vor dem Hund. *(die Angst)*
-4. Gestern hatten wir **Deutsch**. *(das Fach: Nomen)*
-5. Er möchte **Arzt** werden. *(der Arzt)*
+1. ans **Meer** *(das Meer — Nomen)*
+2. gut **schwimmen** *(sie schwimmt — Verb)*
+3. hat **Angst** *(die Angst — Nomen)*
+4. hatten wir **Deutsch** *(das Fach — Nomen)*
+5. möchte **Arzt** werden *(der Arzt — Nomen)*
 6. Bitte **seid** leise! *(ihr seid — Verb)*
-7. Die **Jugend** von heute liest weniger. *(die Jugend)*
-8. Wir treffen uns **morgen** um acht. *(morgen = Umstandswort, klein)*
+7. Die **Jugend** von heute *(die Jugend — Nomen)*
+8. treffen uns **morgen** um acht *(Umstandswort, klein — Test schlägt fehl)*
 
-**d) — Ebene ***:** Fehlertext — 10 Fehler finden, korrigieren und begründen:
+**d) — Ebene ***:** Fehlertext mit Fehlertabelle korrigieren — Lösungen:
 
-| falsch | richtig | Begründung |
+| falsch | richtig | Begründung (Strategie) |
 |---|---|---|
-| das kleine mädchen | das kleine Mädchen | Nomen: das Mädchen |
-| er hat angst | er hat Angst | die Angst |
-| sie hat glück | sie hat Glück | das Glück |
-| am freitag | am Freitag | der Freitag |
-| das auto | das Auto | das Auto |
-| sie lernt spanisch in der schule | sie lernt Spanisch in der Schule | Fachname + Nomen |
-| der sommer war heiß | der Sommer war heiß | der Sommer |
-| wir fuhren in die schweiz | wir fuhren in die Schweiz | Ländername |
-| er ist krank, darum bleibt er zu hause | … bleibt er zu Hause | festes Nomen: das Haus (zu Hause) |
-| die kinder spielen im garten | die Kinder spielen im Garten | Nomen |
+| am freitag | am Freitag | Nomen: der Freitag |
+| die kinder | die Kinder | Nomen: das Kind |
+| das mädchen | das Mädchen | Nomen: das Mädchen |
+| sie hat angst | sie hat Angst | Nomen: die Angst |
+| sie hat glück | sie hat Glück | Nomen: das Glück |
+| das gatter | das Gatter | Nomen: das Gatter |
+| ein sicherer platz | ein sicherer Platz | Nomen: der Platz |
+| in der schule | in der Schule | Nomen: die Schule |
+| ihre eltern | ihre Eltern | Nomen: die Eltern |
+| vom direktor | vom Direktor | Nomen: der Direktor |
 
-*(Im Schülermaterial sind zusätzlich korrekt geschriebene Sätze als Ablenkung enthalten.)*
+*(Im Schülermaterial sind zusätzlich korrekt geschriebene Wörter als Ablenkung enthalten.)*
 
 ---
 
 ## 5. Lösungen zu Station 4 — Auslautverhärtung
 
-**a) — Ebene *:** Wortfamilien — Regel ableiten:
+**Strategien aus „Der Satz der Woche": Verlängern bei b/p, d/t, g/k. Einzahl bilden. (Beispiel aus dem Arbeitsblatt: das Pferd, die Pferde — Wald → die Wälder.)**
 
-- Tag → **Tage** • Hund → **Hunde** • bald → **Balde** • klug → **kluge**
+**a) — Ebene *:** Verlängern — Strategie erklären (Schreibweise–Erklärung–Strategie):
 
-**Regel:** Am Wortende schreibt man b, d, g, obwohl man p, t, k spricht. Durch **Wortverlängerung** (mit -e oder -en) hört man den eigentlichen Laut: Tag – Ta**ge**.
+| Wort | Erklärung | Strategie |
+|---|---|---|
+| Wald | Sagt man Wälder, hört man das d. | Verlängern bei b/p, d/t, g/k |
+| Tag | Sagt man Tage, hört man das g. | Verlängern bei b/p, d/t, g/k |
+| Pferd | Sagt man Pferde, hört man das d. | Verlängern bei b/p, d/t, g/k |
 
-**b) — Ebene **:** b/d/g oder p/t/k? — Lösungen:
+**Regel:** Am Wortende schreibt man b, d, g, obwohl man p, t, k spricht. Man **verlängert** das Wort (mit -e oder -en) oder **bildet die Einzahl** — dann hört man den echten Laut.
+
+**b) — Ebene **:** b/d/g oder p/t/k? — Lösungen (mit Verlängern):
 
 1. Der **Hund** bellt laut. *(Hunde)*
 2. Er hat einen **Tag** frei. *(Tage)*
 3. Der **Krug** ist voll. *(Krüge)*
 4. Sie trägt ein rotes **Kleid**. *(Kleider)*
-5. Das **Gras** ist nass. *(Gräser)*
+5. Das **Gras** ist nass. *(die Gräser / das Gras — Einzahl bilden)*
 6. Der **Berg** ist hoch. *(Berge)*
 7. Es ist zu **kalt**. *(kälter)*
 8. Der **Weg** war lang. *(Wege)*
 9. Die **Hand** ist kalt. *(Hände)*
-10. Ein **kluger** Junge. *(klug — kluge)*
+10. Ein **kluger** Junge. *(klug — die Klugen)*
 
-**c) — Ebene ***:** Fehlertext korrigieren und mit Wortfamilie begründen:
+**c) — Ebene ***:** Fehlertext mit Fehlertabelle korrigieren:
 
-| falsch | richtig | Begründung (Wortfamilie) |
+| falsch | richtig | Strategie |
 |---|---|---|
-| der klang war schön | der Klang war schön | klingen → Klang |
-| das veld ist groß | das Feld ist groß | die Felder |
-| er liest ein buch | er liest ein Buch | die Bücher |
-| der pland | der Planet | die Planeten |
-| sie hat lange geslapt | sie hat lange geschlafen | der Schlaf |
-| ein wilder hunt | ein wilder Hund | die Hunde |
-| der templ | der Tempel | die Tempel |
-| sie ist sehr klow | sie ist sehr klug | die Kluge |
-| der halm ist grün | der Halm ist grün | die Halme |
-| der rad fährt schnell | der Rat fährt schnell *(oder: das Rad)* | die Räte / die Räder — je nach gemeinem Wort |
+| der klang | der Klang | Verlängern: klingen |
+| das veld | das Feld | Verlängern: die Felder |
+| ein buch | ein Buch | Verlängern: die Bücher |
+| der pland | der Planet | Verlängern: die Planeten |
+| geslapt | geschlafen | Verlängern: der Schlaf |
+| ein hunt | ein Hund | Verlängern: die Hunde |
+| der templ | der Tempel | Verlängern: die Tempel |
+| sie ist klow | sie ist klug | Verlängern: die Klugen |
+| der halm | der Halm | Verlängern: die Halme |
+| er hot | er hat | Merkwort-Prüfung (kein Verlängern möglich) |
 
-*(Im Schülermaterial sind zusätzlich korrekt geschriebene Sätze als Ablenkung enthalten; die Fehleranzahl ist dort genau 10.)*
+*(Im Schülermaterial sind zusätzlich korrekt geschriebene Wörter als Ablenkung enthalten.)*
 
 ---
 
 ## 6. Lösungen zu Station 5 — s-Schreibungen
 
-**a) — Ebene *:** Wörter nach s / ss / ß sortieren — Lösung:
+**Regeln aus „Der Satz der Woche" (Arbeitsblatt „Die s-Schreibung"):**
 
-- **s:** die Sonne, die Blume, das Sofa *(s am Wortanfang bzw. zwischen Selbstlauten)*
-- **ss:** das Schloss, das Wasser, der Kessel *(nach kurzem Selbstlaut)*
-- **ß:** die Straße, heißen, der Fuß *(nach langem Selbstlaut oder Zwielaut)*
+| Aussprache | Regel | Beispiele |
+|---|---|---|
+| stimmhaftes s | wird immer als **s** geschrieben | sie, so, Hase |
+| stimmlos nach kurzem Vokal | wird **ss** geschrieben *(Silben klatschen!)* | nass, Nuss, Kuss, Klasse, krass |
+| stimmlos nach langem Vokal | wird **ß** geschrieben | Fuß, Straße |
+| stimmlos nach Doppellaut (ei, ai, au, eu) | wird **ß** geschrieben | Fleiß, außerdem, draußen, heiße |
 
-**b) — Ebene **:** Lückentext (12 Lücken) — Lösungen:
+**Ausnahmen (Merkwörter):** das, was *(stimmlos, aber mit s!)*
 
-1. **Fußball**spieler • 2. **fest** • 3. **Schloss** • 4. **großer** • 5. **heißen** • 6. **willkommen** • 7. **Straße** • 8. **glatt** *(nach langem Selbstlaut)* • 9. **Fluss** • 10. **Wasser** • 11. **Tschüss** • 12. **Gruß**
+**a) — Ebene *:** Wörter sortieren — Lösung:
+
+- **s:** die Sonne, die Blume *(stimmhaft, zwischen Selbstlauten)*
+- **ss:** das Schloss, das Wasser, der Kessel *(stimmlos nach kurzem Vokal — Silben klatschen)*
+- **ß:** die Straße, heißen, der Fuß *(stimmlos nach langem Vokal)*
+
+**b) — Ebene **:** Lückentext (12 Lücken) — Lösungen mit Begründung:
+
+1. **Fußball** *(ß nach langem Vokal)* • 2. **fest** *(ss nach kurzem Vokal)*
+3. **Schloss** *(ss nach kurzem Vokal)* • 4. **großer** *(ß nach langem Vokal)*
+5. **heißen** *(ß nach Doppellaut ei)* • 6. **willkommen** *(mm — Doppelkonsonant nach kurzem Vokal)*
+7. **Straße** *(ß nach langem Vokal)* • 8. **glatt** *(tt — Doppelkonsonant nach kurzem Vokal)*
+9. **Fluss** *(ss nach kurzem Vokal)* • 10. **Wasser** *(ss nach kurzem Vokal)*
+11. **Tschüss** *(ss nach kurzem Vokal)* • 12. **Gruß** *(ß nach langem Vokal)*
 
 **c) — Ebene ***:** Eigene Sätze und Partner-Quiz — Bewertungsregeln:
 
 | Kriterium | Punkte |
 |---|---|
-| Drei Sätze mit korrektem ss (nach kurzem Selbstlaut) | 1 |
-| Drei Sätze mit korrektem ß (nach langem Selbstlaut oder Zwielaut) | 1 |
-| Quiz-Wechsel durchgeführt; Fehler beim Partner korrekt erklärt | 2 |
+| Drei Sätze mit korrektem ss (stimmlos nach kurzem Vokal, mit „Silben klatschen" geprüft) | 1 |
+| Drei Sätze mit korrektem ß (stimmlos nach langem Vokal oder Doppellaut) | 1 |
+| Quiz-Wechsel durchgeführt; Fehler beim Partner mit Regel erklärt | 2 |
 | Alle übrigen Wörter richtig geschrieben | 1 |
 
 ---
 
-## 7. Lösungen zu Station 6 — Fabelwerkstatt
+## 7. Lösungen zu Station 6 — „Satz der Woche" – Werkstatt
 
-**a) — Ebene *:** Fabelanfang vollenden — Bewertung: mindestens fünf Sätze, Konflikt gelöst, Moral vorhanden.
+**a) — Ebene *:** Die „Satz der Woche"-Aufgabe (Methode „Der 5. Satz der Woche") — Musterlösung:
 
-**b) — Ebene **:** Eigene Fabel mit Planungsbogen — Bewertungsraster siehe Station 1d.
+**Schritt 2 — falsche Schreibweisen:** zus ammen → zusammen • ant wortet → antwortet • Geburt stag → Geburtstag
 
-**c) — Ebene ***:** Fabeltheater — Bewertungsregeln:
+**Schritt 5 — richtig aufgeschrieben:**
 
-| Kriterium | Punkte |
+> „Kommen wir zusammen in den Zoo?", fragt Emma.
+> Paul antwortet: „Das ist toll, aber ich habe leider vergessen, dass meine Mutter Geburtstag hat."
+
+*(Schritt 3 — Markierung: wörtliche Rede: „Kommen wir zusammen in den Zoo?" und „Das ist toll, aber … hat." Begleitsätze: „fragt Emma", „Paul antwortet".)*
+
+**b) — Ebene *:** Diktat schreiben, vergleichen, Fehler markieren, Fehlertabelle ausfüllen (Methode „Der 6. Satz der Woche").
+
+**Diktatsatz:** „Die Klasse liest eine spannende Geschichte über ein wildes Pferd, das über die heiße Wiese rennt."
+
+**Fehlertabelle (Muster — so könnte eine ausgefüllte Tabelle aussehen):**
+
+| Groß- und Kleinschreibung | s-Schreibung | Doppelkonsonanten | Auslaute (b/p, d/t, g/k) |
+|---|---|---|---|
+| die klasse → die Klasse | heiße | spannend | das Pferd, die Pferde |
+| die geschichte → die Geschichte | | rennt | |
+| die wiese → die Wiese | | | |
+
+**Auswertung:** „In welcher Kategorie hast du die meisten Fehler gemacht?" — hieran schließt die individuelle Übungsempfehlung an (z. B. noch einmal Station 3, 4 oder 5 der passenden Ebene).
+
+**c) — Ebene **:** Eigenen „Satz der Woche" schreiben — Bewertung: Der Satz enthält alle vier Wortarten; die Wortarten-Tabelle ist ausgefüllt; zu zwei Wörtern ist die Schreibweise mit Strategie erklärt (z. B. „Verlängern", „Nomen groß", „ss nach kurzem Vokal — Silben klatschen"); die drei Absichtsfehler sind sinnvoll gesetzt und werden vom Partner gefunden.
+
+**d) — Ebene ***:** Betonungsübung (Methode „Der 7. Satz der Woche") — Musterlösung für „Du kannst das schaffen.":
+
+| Betonung | Besondere Bedeutung |
 |---|---|
-| Szene deutlich spielbar (Rollen, Ort, Konflikt erkennbar) | 2 |
-| Wörtliche Rede korrekt im Skript verwendet und passend gesprochen | 2 |
-| Fabel-Merkmal „Moral" am Ende erkennbar | 1 |
+| **Du** kannst das schaffen. | Nur du, sonst niemand. |
+| Du kannst das **schaffen**. | Die Aufgabe wirst du auf jeden Fall schaffen können. |
+| Du kannst **das** schaffen. | Genau diese Aufgabe ist für dich lösbar. |
+| Du kannst das schaffen. *(Betonung auf „kannst")* | Es ist für dich machbar. |
+
+*(Die restlichen Satzauswahl-Vorschläge a–f aus dem Arbeitsblatt können zusätzlich verwendet werden.)*
 
 ---
 

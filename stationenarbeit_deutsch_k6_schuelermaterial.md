@@ -1,8 +1,10 @@
 # Stationenarbeit Deutsch — Klasse 6
 
-## Themen: Fabeln • wörtliche Rede • Groß- und Kleinschreibung • Auslautverhärtung • s-Schreibungen
+## Themen: Wortarten • wörtliche Rede • Groß- und Kleinschreibung • Auslautverhärtung • s-Schreibungen
 
 **Umfang: 4 Stunden • Differenzierung: * Grundanforderung • ** mittlerer Anspruch • *** hoher Anspruch**
+
+**Deine Strategien (aus „Der Satz der Woche"):** Satzanfänge groß • Nomen groß • Verlängern bei b/p, d/t, g/k • Einzahl bilden • Silben klatschen
 
 Name: _______________ Partner/Partnerin: _______________ Klasse: _______ Datum: _______________
 
@@ -14,90 +16,90 @@ Trage ein, welche Aufgabe du an welcher Station bearbeitet hast. Nach der Selbst
 
 | Station | * | ** | *** | Punkte | Kontrollzeichen |
 |---|---|---|---|---|---|
-| 1 — Fabeln | ☐ | ☐ | ☐ | | |
+| 1 — Wortarten | ☐ | ☐ | ☐ | | |
 | 2 — Wörtliche Rede | ☐ | ☐ | ☐ | | |
 | 3 — Groß-/Kleinschreibung | ☐ | ☐ | ☐ | | |
 | 4 — Auslautverhärtung | ☐ | ☐ | ☐ | | |
 | 5 — s-Schreibungen | ☐ | ☐ | ☐ | | |
-| 6 — Fabelwerkstatt | ☐ | ☐ | ☐ | | |
+| 6 — „Satz der Woche" – Werkstatt | ☐ | ☐ | ☐ | | |
 
 **Punktzahl gesamt :** ______ / 42
 
 ---
 
-# Station 1 — Fabeln 🦊
+# Station 1 — Wortarten 📦
 
-## Aufgabe 1a — * : Merkmale der Fabel finden
+## Aufgabe 1a — * : Wörter nach Wortarten ordnen
 
-Lies die Fabel „Die Ameise und die Taube".
+Lies den Satz und ordne die Wörter nach Wortarten:
 
-> **Die Ameise und die Taube** *(nach Äsop)*
-> Eine Ameise fiel in einen Bach und wurde vom Wasser fortgetragen. Eine Taube sah sie und warf ein Blatt in den Bach. Die Ameise kletterte darauf und erreichte das Ufer. Kurz darauf saß die Taube auf einem Ast, und ein Jäger wollte sie mit einem Netz fangen. Die Ameise biss ihn in den Fuß. Der Jäger zuckte zusammen, und die Taube flog davon.
+> **Die Klasse liest eine spannende Geschichte über ein wildes Pferd, das über die heiße Wiese rennt.**
 
-Markiere im Text mit drei verschiedenen Farben:
+| Nomen | Artikel | Verben | Adjektive |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+| | | | |
 
-- die **Tiere**, die wie Menschen handeln und sprechen
-- den **Konflikt** (was ist das Problem?)
-- den **Schluss**, der die **Lehre** zeigt
+**Tipp (wie im Arbeitsblatt):** Bei Nomen schreibst du den Artikel dazu (z. B. „Klasse (die), Einzahl"). Bei Verben gibst du die Grundform an (z. B. „liest (Grundform: lesen)").
 
-## Aufgabe 1b — * : Moral zuordnen
+## Aufgabe 1b — * : Einzahl bilden
 
-Verbinde die Moral mit der passenden Fabel. Schreibe auf, woran du es erkennst.
+Bilde von allen Nomen die Einzahl:
 
-- Moral 1: „Wer anderen hilft, hilft oft auch sich selbst."
-- Moral 2: „Wer schmeichelt, tut das meist nur aus Eigennutz."
+> **Im Wald leben wilde Tiere, hohe Bäume, finstere Büsche, grüne Gräser, kleine Insekten und ein Einhorn.**
 
-| Moral | Fabel |
-|---|---|
-| Moral 1 | Die Ameise und die Taube — oder: Der Fuchs und die Krähe? |
-| Moral 2 | Die Ameise und die Taube — oder: Der Fuchs und die Krähe? |
+| Mehrzahl | Artikel | Einzahl |
+|---|---|---|
+| die Einhörner | das | das Einhorn |
+| die Tiere | | |
+| die Bäume | | |
+| die Büsche | | |
+| die Gräser | | |
+| die Insekten | | |
 
-## Aufgabe 1c — ** : Die Fabel untersuchen
+## Aufgabe 1c — ** : Wortarten in einem neuen Satz
 
-Beantworte in ganzen Sätzen:
+Lies den Satz und ordne alle Wörter nach Wortarten. Gib bei jedem Verb die Grundform und bei jedem Nomen Artikel, Einzahl und Geschlecht an:
 
-1. Wie sind die beiden Tiere? Finde je **zwei Eigenschaften** und belege sie mit dem Text.
-2. Beschreibe den **Konflikt** in zwei bis drei Sätzen.
-3. Formuliere die **Moral** der Fabel mit eigenen Worten.
+> **Der kleine Hund rennt schnell über die große Wiese und bellt laut.**
 
-## Aufgabe 1d — *** : Eigene Fabel schreiben
+| Nomen | Artikel | Verben | Adjektive |
+|---|---|---|---|
+| | | | |
 
-Schreibe eine eigene kurze Fabel (mindestens 10 Sätze).
+## Aufgabe 1d — *** : Eigenen Satz bauen
 
-**So gehst du vor:**
+Schreibe einen eigenen Satz, der **alle vier Wortarten** enthält (Nomen, Artikel, Verb, Adjektiv).
 
-1. Wähle **zwei Tiere** und entscheide, welche menschliche Eigenschaft sie haben (z. B. neugierig, faul, mutig).
-2. Überlege einen **Konflikt** zwischen ihnen.
-3. Schreibe die Fabel mit einem **Höhepunkt** und einem **Schluss**.
-4. Formuliere die **Moral**.
+- Fülle dann die Wortarten-Tabelle für deinen Satz aus (wie in Aufgabe 1a).
+- Gib deinen Satz deinem Partner/deiner Partnerin — er/sie ordnet die Wörter nach Wortarten und kontrolliert dich.
 
 ---
 
 # Station 2 — Wörtliche Rede 💬
 
-## Aufgabe 2a — * : Wörtliche Rede finden
+## Aufgabe 2a — * : Wörtliche Rede und Begleitsätze markieren
 
-Lies den Text und unterstreiche alle wörtliche Rede.
+Lies den Text und unterstreiche die **wörtliche Rede** rot und die **Begleitsätze** grün *(wenn du keine Farben hast: wörtliche Rede doppelt, Begleitsätze einfach unterstreichen)*.
 
 > **Der Rabe und der Fuchs** *(nach Äsop)*
 > Ein Rabe saß auf einem Ast und hielt ein Stück Käse im Schnabel. Ein Fuchs kam vorbei und rief: „Wie schön Sie sind, Herr Rabe! Welche glänzenden Federn Sie haben! Singen Sie doch einmal!" Der Rabe war sehr stolz. Er öffnete den Schnabel und rief laut: „Krah, krah!" Dabei fiel der Käse herunter. Der Fuchs schnappte ihn sich und lief davon.
 
-## Aufgabe 2b — * : Anführungszeichen setzen
+## Aufgabe 2b — ** : Begleitsätze ergänzen
 
-Setze die Anführungszeichen („ ") richtig ein:
-
-1. Lisa sagte: Ich habe meine Hausaufgaben schon gemacht.
-2. Kommst du mit auf den Spielplatz? — fragte Tim.
-3. Achtung, der Bus fährt gleich los! — rief die Mutter.
-4. Der Lehrer erklärte: Morgen beginnt die neue Lektion.
-
-## Aufgabe 2c — ** : Begleitsätze ergänzen
-
-Setze einen passenden Begleitsatz hinter die wörtliche Rede. Achte auf das richtige Satzzeichen (Komma, Fragezeichen, Ausrufezeichen) und Groß-/Kleinschreibung!
+Setze einen passenden Begleitsatz hinter die wörtliche Rede. Achte auf das richtige Satzzeichen (Komma, Fragezeichen, Ausrufezeichen) und die Groß-/Kleinschreibung!
 
 1. „Es regnet heute den ganzen Tag." _______________
 2. „Wann kommt der nächste Zug?" _______________
 3. „Pass auf, wo du läufst!" _______________
+
+## Aufgabe 2c — ** : Satzzeichen ergänzen und Satz richtig aufschreiben
+
+1. „Ich habe meine Hausaufgaben schon gemacht" sagt Lisa
+2. „kommst du mit in den Schwimmbad" fragt Tim
+3. Der Lehrer erklärt „morgen schreiben wir eineProbe" *(Achtung: Auch die Rechtschreibung ist hier falsch — streiche durch und schreibe richtig ab!)*
 
 ## Aufgabe 2d — *** : Wörtliche → indirekte Rede
 
@@ -109,25 +111,36 @@ Schreibe die wörtliche Rede in indirekte Rede um. Benutze Konjunktiv (er habe, 
 
 ## Aufgabe 2e — *** : Eigener Dialog
 
-Schreibe einen Dialog zwischen **zwei Tieren deiner Fabel aus Station 1** (mindestens sechs Sprechzeiten). Achte auf:
+Schreibe einen Dialog zwischen **zwei Personen aus deiner Klasse** (mindestens sechs Sprechzeiten). Achte auf:
 
 - korrekte Anführungszeichen
 - Begleitsätze vor, nach oder in der Mitte der wörtlichen Rede
 - Frage- und Ausrufezeichen
+- Richtigkeitsschreibung
 
 ---
 
 # Station 3 — Groß- und Kleinschreibung ✏️
 
-## Aufgabe 3a — * : Nomen finden
+**Deine Strategien:** Satzanfänge schreibt man groß. Nomen schreibt man groß. Teste mit der Wortarten-Tabelle aus Station 1: „der/die/das" davor setzen!
 
-Unterstreiche im Satz alle **Nomen** (Namenwörter). Teste mit dem Signalworttest: „der/die/das" davor setzen!
+## Aufgabe 3a — * : Schreibweise erklären (wie im Arbeitsblatt)
 
-> Am Sonntag fuhr die Familie mit dem Fahrrad in den Wald.
+Erkläre die Schreibweise in der Tabelle — mit Erklärung und Strategie:
+
+> **Am Sonntag fuhr die Familie mit dem Fahrrad in den Wald.**
+
+| Schreibweise | Erklärung | Strategie |
+|---|---|---|
+| Am | | |
+| Sonntag | | |
+| Familie | | |
+| Fahrrad | | |
+| Wald | | |
 
 ## Aufgabe 3b — * : Groß oder klein?
 
-Entscheide: groß oder klein? Begründe mit dem Test (Nomen mit der/die/das, Verb mit er/sie/es, Adjektiv mit „ist sehr").
+Entscheide: groß oder klein? Begründe mit dem Wortarten-Test (Nomen mit der/die/das, Verb mit er/sie/es, Adjektiv mit „ist sehr").
 
 1. Er hat große Angst / angst. → ___________
 2. Wir gehen am Nachmittag schwimmen / Schwimmen. → ___________
@@ -138,7 +151,7 @@ Entscheide: groß oder klein? Begründe mit dem Test (Nomen mit der/die/das, Ver
 
 ## Aufgabe 3c — ** : Lückentext
 
-Setze groß oder klein ein und begründe mit dem Worttest:
+Setze groß oder klein ein und begründe mit dem Wortarten-Test:
 
 1. Im Sommer fahren wir ans __________ (meer). — Test: __________
 2. Sie kann sehr gut __________ (schwimmen). — Test: __________
@@ -149,34 +162,41 @@ Setze groß oder klein ein und begründe mit dem Worttest:
 7. Die __________ (jugend) von heute liest weniger. — Test: __________
 8. Wir treffen uns __________ (morgen) um acht. — Test: __________
 
-## Aufgabe 3d — *** : Fehlertext
+## Aufgabe 3d — *** : Fehlertext mit Fehlertabelle
 
-Der folgende Text enthält **zehn Fehler** in der Groß-/Kleinschreibung. Verbessere sie und begründe jeden Fehler mit dem Worttest.
+Der Text enthält **zehn Fehler** in der Groß-/Kleinschreibung. Verbessere sie und trage die Fehler in die Fehlertabelle ein (Strategie dazu notieren!).
 
 > Am freitag fuhren die kinder mit ihren eltern in den Zoo. Das kleine mädchen wollte sofort zu den Affen, aber sie hat angst vor den großen Tieren. Sie hat glück: Die Pflegerin öffnete das gatter und führte die Familie zu einem sicheren platz. Danach sahen sie das Auto vom Direktor und lernten viel über die Arbeit in der schule der Zoowärter.
 
-*(Hinweis: Zusätzlich enthält der Text korrekt geschriebene Wörter — nicht jede Zeile enthält einen Fehler!)*
+| falsch | richtig | Strategie |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+
+*(Hinweis: Zusätzlich enthält der Text korrekt geschriebene Wörter — nicht jedes Wort enthält einen Fehler!)*
 
 ---
 
 # Station 4 — Auslautverhärtung 🔤
 
-## Aufgabe 4a — * : Wortfamilien und Regel
+**Deine Strategien:** Verlängern bei b/p, d/t, g/k. Einzahl bilden. *(Beispiel aus dem Arbeitsblatt: das Pferd, die Pferde — Wald → die Wälder)*
 
-Ordne die Wörter ihrer Familie zu und finde die Regel:
+## Aufgabe 4a — * : Schreibweise erklären (wie im Arbeitsblatt)
 
-| Wort | verlängert |
-|---|---|
-| Tag | ___________ |
-| Hund | ___________ |
-| bald | ___________ |
-| klug | ___________ |
+| Schreibweise | Erklärung | Strategie |
+|---|---|---|
+| Wald | Sagt man Wälder, hört man das d. | Verlängern bei b/p, d/t, g/k |
+| Tag | | |
+| Pferd | | |
 
-Schreibe die Regel in ein bis zwei Sätzen auf: _________________________
+Schreibe die Regel auf: _________________________
 
 ## Aufgabe 4b — ** : b/d/g oder p/t/k?
 
-Entscheide und begründe mit einem verwandten Wort:
+Entscheide und begründe mit dem Verlängern (verwandtes Wort):
 
 1. Der __________ (hund/t) bellt laut. — Verwandt: __________
 2. Er hat einen __________ (tag/t) frei. — Verwandt: __________
@@ -189,17 +209,36 @@ Entscheide und begründe mit einem verwandten Wort:
 9. Die __________ (hand/t) ist kalt. — Verwandt: __________
 10. Ein __________ (klug/k)er Junge. — Verwandt: __________
 
-## Aufgabe 4c — *** : Fehlertext
+## Aufgabe 4c — *** : Fehlertext mit Fehlertabelle
 
-Der Text enthält **zehn Fehler** in der Auslautverhärtung. Verbessere sie und begründe jedes Wort mit seiner Wortfamilie.
+Der Text enthält **zehn Fehler** in der Auslautverhärtung. Verbessere sie und trage die Fehler in die Fehlertabelle ein (Strategie: Verlängern — verwandtes Wort angeben!).
 
 > Der klang der Musik war schön. Vom veld hörte man ein leises Rauschen, und ein hunt lief am templ vorbei. Auf dem berg stand ein pland mit grünen halm. Ein klow Kind las dort ein buch, das es am Tag vorher geschenkt bekommen hatte. Sie ist sehr froh und sitzt noch immer dort.
 
-*(Hinweis: Zusätzlich enthält der Text korrekt geschriebene Wörter — nicht jede Zeile enthält einen Fehler!)*
+| falsch | richtig | Verwandtes Wort |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+
+*(Hinweis: Zusätzlich enthält der Text korrekt geschriebene Wörter — nicht jedes Wort enthält einen Fehler!)*
 
 ---
 
 # Station 5 — s-Schreibungen 📝
+
+**Deine Regeln (aus „Der Satz der Woche" – „Die s-Schreibung"):**
+
+| Aussprache | Regel | Beispiele |
+|---|---|---|
+| stimmhaftes s | wird immer **s** geschrieben | sie, so, Hase |
+| stimmlos nach kurzem Vokal | **ss** *(Silben klatschen!)* | nass, Nuss, Kuss, Klasse |
+| stimmlos nach langem Vokal | **ß** | Fuß, Straße |
+| stimmlos nach Doppellaut (ei, ai, au, eu) | **ß** | Fleiß, außerdem, heiße |
+
+**Ausnahmen (Merkwörter):** das, was
 
 ## Aufgabe 5a — * : Wörter sortieren
 
@@ -207,21 +246,15 @@ Schreibe die Wörter in die richtige Spalte:
 
 > die Sonne • das Schloss • die Straße • das Wasser • heißen • der Fuß • die Blume • der Kessel
 
-| s | ss | ß |
+| s (stimmhaft) | ss (stimmlos, kurzer Vokal) | ß (stimmlos, langer Vokal / Doppellaut) |
 |---|---|---|
 | | | |
 | | | |
 | | | |
 
-Schreibe die drei Regeln auf:
-
-- **ss** nach ______________________ (Beispiel: __________)
-- **ß** nach ______________________ (Beispiel: __________)
-- **s** am ______________________ oder zwischen ______________________ (Beispiel: __________)
-
 ## Aufgabe 5b — ** : Lückentext (12 Lücken)
 
-Setze s, ss oder ß ein:
+Setze s, ss oder ß ein und begründe mit der Regel:
 
 1. Der __________ballspieler trat den Ball __________ (1, 2).
 2. Im __________ wohnte ein __________er Riese (3, 4).
@@ -232,42 +265,89 @@ Setze s, ss oder ß ein:
 
 ## Aufgabe 5c — *** : Eigene Sätze + Partner-Quiz
 
-1. Schreibe **drei Sätze**, in denen Wörter mit **ss** nach kurzem Selbstlaut vorkommen.
-2. Schreibe **drei Sätze**, in denen Wörter mit **ß** nach langem Selbstlaut oder Zwielaut (ei, ai, au, eu) vorkommen.
-3. Tausche mit deinem Partner/deiner Partnerin: Lass drei Wörter weg — dein Partner muss sie ergänzen und die Regel erklären.
+1. Schreibe **drei Sätze**, in denen Wörter mit **ss** nach kurzem Vokal vorkommen. Klatsche die Silben nach und prüfe!
+2. Schreibe **drei Sätze**, in denen Wörter mit **ß** nach langem Vokal oder Doppellaut (ei, ai, au, eu) vorkommen.
+3. Tausche mit deinem Partner/deiner Partnerin: Lass drei Wörter weg — dein Partner muss sie ergänzen und die **Regel** erklären.
 
 ---
 
-# Station 6 — Fabelwerkstatt 🎭
+# Station 6 — „Satz der Woche" – Werkstatt 🖋️
 
-## Aufgabe 6a — * : Fabelanfang vollenden
+## Aufgabe 6a — * : Die „Satz der Woche"-Aufgabe
 
-Vervollständige die Fabel (mindestens fünf Sätze und eine Moral am Ende):
+*(Genau wie im Arbeitsblatt „Der 5. Satz der Woche" — arbeite die Schritte in dieser Reihenfolge ab!)*
 
-> **Die Maus und der Löwe** *(nach Äsop)*
-> Eine Maus lief über einen schlafenden Löwen. Der Löwe erwachte und fing sie. „Lass mich gehen!", bat die Maus. „Vielleicht kann ich dir eines Tages helfen." Der Löwe lachte über die kleine Maus — aber er ließ sie laufen. …
+> kommen wir zus ammen in den Zoo fragt Emma
+> Paul ant wortet Das ist toll aber ich habe leider
+> vergessen dass meine Mutter Geburt stag hat
 
-## Aufgabe 6b — ** : Eigene Fabel mit Planungsbogen
+1. **Lies** den Satz.
+2. **Streiche** die falschen Schreibweisen durch.
+3. **Unterstreiche** die wörtliche Rede rot und die Begleitsätze grün *(ohne Farben: wörtliche Rede doppelt, Begleitsätze einfach)*.
+4. **Ergänze** die fehlenden Satzschlusszeichen und die Zeichen für die wörtliche Rede.
+5. **Schreibe** den Satz mit Satzzeichen richtig auf.
 
-Nutze den Planungsbogen und schreibe deine eigene Fabel:
+## Aufgabe 6b — * : Diktat mit Fehlertabelle
 
-| Planung | Deine Notizen |
+*(Methode „Der 6. Satz der Woche")*
+
+1. **Schreibe** den Satz auf, der diktiert wird.
+2. **Vergleiche** den Satz mit der Vorlage (deiner Lehrkraft/deinem Partner).
+3. **Markiere** deine Fehler.
+4. **Trage** deine Fehler in die Fehlertabelle ein.
+5. **Ordne** die Wörter des Satzes nach Wortarten.
+
+| Groß- und Kleinschreibung | s-Schreibung | Doppelkonsonanten | Auslaute (b/p, d/t, g/k) |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+
+**In welcher Kategorie hast du die meisten Fehler gemacht?** _________________________
+
+*(Übungstipp: Wiederhole genau die Station, die zu deiner Fehlerkategorie passt — auf deiner Ebene!)*
+
+| Nomen | Artikel | Verben | Adjektive |
+|---|---|---|---|
+| | | | |
+
+## Aufgabe 6c — ** : Eigener „Satz der Woche"
+
+Schreibe einen eigenen Satz (mindestens acht Wörter) und biete ihn als Diktat an:
+
+1. Schreibe den Satz **richtig** auf und prüfe jede Schreibweise mit deiner Strategie.
+2. Schreibe den Satz ein zweites Mal auf — aber diesmal mit **drei Absichtsfehlern** (Groß-/Kleinschreibung, s-Schreibung oder Auslautverhärtung).
+3. Gib den Satz deinem Partner/deiner Partnerin: Er/sie findet und korrigiert die Fehler.
+4. Erkläre zu zwei Wörtern deines Satzes die Schreibweise mit der Strategie (wie im Arbeitsblatt: Schreibweise — Erklärung — Strategie).
+
+| Schreibweise | Erklärung | Strategie |
+|---|---|---|
+| | | |
+| | | |
+
+## Aufgabe 6d — *** : Betonungsübung
+
+*(Methode „Der 7. Satz der Woche")*
+
+1. **Spreche** den Satz, indem du jeweils den unterstrichenen Teil betonst.
+2. **Schreibe** auf, was jeweils durch die Betonung deutlich wird.
+
+> **Du kannst das schaffen.**
+
+| Betonung | Besondere Bedeutung |
 |---|---|
-| Tiere (2–3) | |
-| Eigenschaften der Tiere | |
-| Ort der Geschichte | |
-| Konflikt | |
-| Höhepunkt | |
-| Lösung | |
-| Moral | |
+| **Du** kannst das schaffen. | |
+| Du kannst **das** schaffen. | |
+| Du kannst das **schaffen**. | |
 
-## Aufgabe 6c — *** : Fabeltheater
+3. **Wähle** einen der Sätze aus und mache die Übung mit deinem Partner/deiner Partnerin:
 
-Wandle eine Fabel (eigene oder aus Station 1) in ein kleines Theaterstück um:
-
-1. Schreibe ein **Skript** mit mindestens sechs Sprechzeiten.
-2. Schreibe die **wörtliche Rede korrekt** (Anführungszeichen, Begleitsätze).
-3. Verteile die Rollen und übe die Szene ein — am Ende der Stunde präsentieren ausgewählte Gruppen ihre Szene.
+a. Ich fahre morgen mit dem Zug nach Berlin.
+b. Alle glauben, dass er der Täter war.
+c. Niemand macht das freiwillig.
+d. Du kannst das schaffen.
+e. Mamas Brieftasche wurde gestohlen.
+f. Wir haben ihn nie gefragt.
 
 ---
 
