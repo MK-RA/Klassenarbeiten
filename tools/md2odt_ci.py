@@ -43,22 +43,23 @@ def make_doc():
         return s
 
     h1 = add_style("KAH1", textprops=TextProperties(fontfamily=FONT, fontsize="16pt", fontweight="bold", color="000000"),
-                   paraprops=ParagraphProperties(margintop="0.2cm", marginbottom="0.3cm"))
+                   paraprops=ParagraphProperties(margintop="0.2cm", marginbottom="0.3cm", lineheight="150%"))
     h2 = add_style("KAH2", textprops=TextProperties(fontfamily=FONT, fontsize="12pt", fontweight="bold", color="000000"),
-                   paraprops=ParagraphProperties(margintop="0.4cm", marginbottom="0.2cm"))
+                   paraprops=ParagraphProperties(margintop="0.4cm", marginbottom="0.2cm", lineheight="150%"))
     h3 = add_style("KAH3", textprops=TextProperties(fontfamily=FONT, fontsize="11pt", fontweight="bold", color="000000"),
-                   paraprops=ParagraphProperties(margintop="0.3cm", marginbottom="0.15cm"))
-    para = add_style("KAPara", textprops=TextProperties(fontfamily=FONT, fontsize="11pt"))
+                   paraprops=ParagraphProperties(margintop="0.3cm", marginbottom="0.15cm", lineheight="150%"))
+    para = add_style("KAPara", textprops=TextProperties(fontfamily=FONT, fontsize="11pt"),
+                     paraprops=ParagraphProperties(lineheight="150%"))
     quote = add_style("KAQuote", textprops=TextProperties(fontfamily=FONT, fontsize="11pt", fontstyle="italic"),
-                      paraprops=ParagraphProperties(marginleft="0.8cm", marginright="0.4cm",
+                      paraprops=ParagraphProperties(marginleft="0.8cm", marginright="0.4cm", lineheight="150%",
                                                     borderleft="0.05cm solid #666666", paddingleft="0.3cm"))
     quoteb = add_style("KAQuoteBold", textprops=TextProperties(fontfamily=FONT, fontsize="11pt", fontweight="bold"),
-                       paraprops=ParagraphProperties(marginleft="0.8cm", marginright="0.4cm",
+                       paraprops=ParagraphProperties(marginleft="0.8cm", marginright="0.4cm", lineheight="150%",
                                                      borderleft="0.05cm solid #666666", paddingleft="0.3cm"))
     listp = add_style("KAList", textprops=TextProperties(fontfamily=FONT, fontsize="11pt"),
-                      paraprops=ParagraphProperties(marginleft="0.8cm"))
+                      paraprops=ParagraphProperties(marginleft="0.8cm", lineheight="150%"))
     listnum = add_style("KAListNum", textprops=TextProperties(fontfamily=FONT, fontsize="11pt"),
-                        paraprops=ParagraphProperties(marginleft="1.0cm"))
+                        paraprops=ParagraphProperties(marginleft="1.0cm", lineheight="150%"))
     cellb = Style(name="KACellBold", family="table-cell")
     cellb.addElement(TableCellProperties(border="0.02cm solid #333333", padding="0.08cm",
                                          backgroundcolor="#e6e6e6"))

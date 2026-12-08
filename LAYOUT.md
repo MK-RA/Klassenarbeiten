@@ -11,6 +11,7 @@ Basierend auf der Schulvorlage „Formblatt bzw. Arbeitsblatt Vorlage-3.docx" (O
 | Fließtext | 11 pt, schwarz |
 | Logo | Kopfzeile jeder Seite, links, ca. 5,67 × 2,89 cm (`logo_ohs.png`) |
 | Farben | keine Akzentfarben; Tabellenköpfe mit grauer Schattierung (#e6e6e6) |
+| Zeilenabstand | 1,5 (alle Absätze) |
 | Seite | A4; Ränder: oben/links/rechts 2,5 cm, unten 2,0 cm; Kopfzeile ab 1,25 cm |
 
 ## Anwendung
