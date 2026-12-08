@@ -4,7 +4,7 @@
 
 **Umfang: 4 Stunden (4 × 45 Minuten) • Differenzierung: * Grundanforderung • ** mittlerer Anspruch • *** hoher Anspruch**
 
-**Methodische Grundlage:** „Der Satz der Woche" — die Rechtschreibstrategien und Regeln der Arbeitsblätter werden direkt verwendet (Verlängern, Einzahl bilden, Silben klatschen, Wortarten-Tabelle, Fehlertabelle).
+**Methodische Grundlage:** „Der Satz der Woche" — die Rechtschreibstrategien und Regeln der Arbeitsblätter werden direkt verwendet (Verlängern, Einzahl bilden, Silben klatschen, Wortarten-Tabelle, Fehlertabelle). **Alle Beispielsätze sind neu und dem Modell des Arbeitsblattes nachgebildet**, damit sie nicht einfach aus der Vorlage abgeschrieben werden können.
 
 *(Material für die Lehrkraft — Organisationsplan und Lösungen)*
 
@@ -27,7 +27,7 @@ Die Stationenarbeit umfasst **sechs Stationen**: fünf Übungsstationen zu den e
 | 1 | Einführung: Wortarten wiederholen (Nomen, Verben, Adjektive, Artikel) an „Der 2. Satz der Woche". Danach Station 1 (Wortarten) | Station 1, Stationspass |
 | 2 | Stationen 2 (wörtliche Rede) und 3 (Groß-/Kleinschreibung) — Gruppen starten versetzt an zwei Stationen | Stationen 2 + 3 |
 | 3 | Stationen 4 (Auslautverhärtung) und 5 (s-Schreibungen) — Gruppen starten versetzt | Stationen 4 + 5 |
-| 4 | Station 6 („Satz der Woche" – Werkstatt mit Diktat und Fehlertabelle), Fertigstellung offener Aufgaben, Reflexion mit dem Stationspass | Station 6, Stationspass |
+| 4 | Station 6 („Satz der Woche" – Werkstatt mit der 5-Schritte-Aufgabe, Diktat und Fehlertabelle), Fertigstellung offener Aufgaben, Reflexion mit dem Stationspass | Station 6, Stationspass |
 
 **Organisationstipps:**
 
@@ -43,27 +43,33 @@ Die Stationenarbeit umfasst **sechs Stationen**: fünf Übungsstationen zu den e
 
 ## 2. Lösungen zu Station 1 — Wortarten
 
-**a) — Ebene *:** Ordne die Wörter des Satzes nach Wortarten (Satz: „Die Klasse liest eine spannende Geschichte über ein wildes Pferd, das über die heiße Wiese rennt."):
+**a) — Ebene *:** Ordne die Wörter des Satzes nach Wortarten (Satz: „Der fleißige Gärtner pflanzt bunte Blumen in den schönen Garten."):
 
 | Wortart | Wörter |
 |---|---|
-| Nomen | die Klasse (die, Einzahl) • eine Geschichte (die, Einzahl) • ein Pferd (das, Einzahl) • die Wiese (die, Einzahl) |
-| Artikel | die (bestimmter Artikel, Einzahl) • eine (unbestimmter Artikel, Einzahl) • ein (unbestimmter Artikel, Einzahl) • das (bestimmter Artikel, Einzahl) |
-| Verben | liest (Grundform: lesen) • rennt (Grundform: rennen) |
-| Adjektive | spannende • wildes • heiße |
+| Nomen | der Gärtner (der, männlich, Einzahl) • die Blumen (Einzahl: die Blume) • den Garten (der, männlich, Einzahl) |
+| Artikel | der (bestimmter Artikel, Einzahl) • den (bestimmter Artikel, Einzahl) |
+| Verben | pflanzt (Grundform: pflanzen) |
+| Adjektive | fleißige • bunte • schönen |
 
-**b) — Ebene *:** Einzahl bilden (Satz: „Im Wald leben wilde Tiere, hohe Bäume, finstere Büsche, grüne Gräser, kleine Insekten und ein Einhorn."):
+**b) — Ebene *:** Einzahl bilden (Satz: „Auf dem Bauernhof leben dicke Schweine, kleine Ferkel, weiße Schafe, freche Ziegen und ein treuer Hund."):
 
 | Mehrzahl | Artikel | Einzahl |
 |---|---|---|
-| die Einhörner | das | das Einhorn |
-| die Tiere | das | das Tier |
-| die Bäume | der | der Baum |
-| die Büsche | der | der Busch |
-| die Gräser | das | das Gras |
-| die Insekten | das | das Insekt |
+| die Schweine | das | das Schwein |
+| die Ferkel | das | das Ferkel |
+| die Schafe | das | das Schaf |
+| die Ziegen | die | die Ziege |
+| die Hunde | der | der Hund |
 
-**c) — Ebene **:** Wortarten in einem eigenen Satz bestimmen — Bewertung: Alle Wörter einer der vier Wortarten zugeordnet; bei Verben die Grundform angegeben; bei Nomen Artikel, Einzahl und Geschlecht notiert.
+**c) — Ebene **:** Wortarten in einem neuen Satz bestimmen (Satz: „Die mutige Feuerwehrfrau löscht das große Feuer und rettet die kleine Katze."):
+
+| Wortart | Wörter |
+|---|---|
+| Nomen | die Feuerwehrfrau (die, weiblich, Einzahl) • das Feuer (das, Einzahl) • die Katze (die, weiblich, Einzahl) |
+| Artikel | die (bestimmter Artikel, Einzahl) • das (bestimmter Artikel, Einzahl) |
+| Verben | löscht (Grundform: löschen) • rettet (Grundform: retten) |
+| Adjektive | mutige • große • kleine |
 
 **d) — Ebene ***:** Eigenen Satz bauen — Bewertung: Der Satz enthält alle vier Wortarten; die Wortarten-Tabelle ist vollständig und richtig ausgefüllt (bei Verben Grundform, bei Nomen Artikel und Einzahl); die Partnerkontrolle ist durchgeführt.
 
@@ -73,17 +79,17 @@ Die Stationenarbeit umfasst **sechs Stationen**: fünf Übungsstationen zu den e
 
 **a) — Ebene *:** Wörtliche und begleitende Teile markieren (Text „Der Rabe und der Fuchs" im Schülermaterial) — Erwartung: wörtliche Rede z. B. rot unterstrichen („Wie schön Sie sind, Herr Rabe! …" und „Krah, krah!"), Begleitsätze z. B. grün unterstrichen („rief der Fuchs", „Der Rabe öffnete den Schnabel und rief laut:").
 
-**b) — Ebene **:** Satzzeichen ergänzen und Satz richtig aufschreiben — Lösungen:
+**b) — Ebene **:** Begleitsätze ergänzen — Musterlösungen (andere passende Begleitsätze sind richtig, sofern Satzzeichen und Groß-/Kleinschreibung stimmen):
 
-1. „Ich habe meine Hausaufgaben schon gemacht", sagt Lisa.
-2. „Kommst du mit in das Schwimmbad?", fragt Tim.
-3. Der Lehrer erklärt: „Morgen schreiben wir eine Probe."
+1. „Ich habe mein Fahrradschloss verloren.", sagt Ben traurig.
+2. „Wann beginnt der Film?", fragt Paula.
+3. „Hilf mir bitte beim Aufräumen!", ruft der kleine Bruder.
 
-**c) — Ebene **:** Begleitsätze ergänzen — Lösungen:
+**c) — Ebene **:** Satzzeichen ergänzen und Satz richtig aufschreiben — Lösungen:
 
-1. „Es regnet heute den ganzen Tag", seufzte Anna. *(nachgestellter Begleitsatz: Komma statt Punkt; danach klein weiterschreiben)*
-2. „Wann kommt der nächste Zug?", fragte der Reisende.
-3. „Pass auf, wo du läufst!", rief der Radfahrer.
+1. „Das Wetter ist heute super!", ruft Jonas.
+2. „Können wir einkaufen gehen?", fragt Lisa.
+3. Papa erklärt: „Am Sonntag besuchen wir Oma."
 
 **d) — Ebene ***:** Wörtliche in indirekte Rede umschreiben — Musterlösungen:
 
@@ -107,14 +113,17 @@ Die Stationenarbeit umfasst **sechs Stationen**: fünf Übungsstationen zu den e
 
 **Strategien aus „Der Satz der Woche": Satzanfänge schreibt man groß. Nomen schreibt man groß. (Wortarten-Test aus Station 1: der/die/das davor setzen.)**
 
-**a) — Ebene *:** Nomen im Mustersatz markieren und Schreibweise erklären (Schreibweise–Erklärung–Strategie):
+**a) — Ebene *:** Schreibweise erklären (Schreibweise–Erklärung–Strategie):
 
 | Wort | Erklärung | Strategie |
 |---|---|---|
-| Am | steht nicht am Satzanfang, kein Nomen | klein |
-| Sonntag | Nomen (der Sonntag) | Nomen schreibt man groß. |
+| In | steht mitten im Satz, kein Nomen | klein |
+| der | Artikel | klein |
+| Schule | Nomen (die Schule) | Nomen schreibt man groß. |
+| lernen | Verb (sie lernen) | Verben schreibt man klein. |
+| Kinder | Nomen (das Kind) | Nomen schreibt man groß. |
 
-> Am **Sonntag** fuhr die **Familie** mit dem **Fahrrad** in den **Wald**.
+> **In der Schule lernen die Kinder jeden Tag Neues.**
 
 **b) — Ebene *:** Groß oder klein? — Lösungen (mit Strategie):
 
@@ -134,7 +143,7 @@ Die Stationenarbeit umfasst **sechs Stationen**: fünf Übungsstationen zu den e
 5. möchte **Arzt** werden *(der Arzt — Nomen)*
 6. Bitte **seid** leise! *(ihr seid — Verb)*
 7. Die **Jugend** von heute *(die Jugend — Nomen)*
-8. treffen uns **morgen** um acht *(Umstandswort, klein — Test schlägt fehl)*
+8. treffen uns **morgen** um acht *(Umstandswort, klein — der/die/das-Test schlägt fehl)*
 
 **d) — Ebene ***:** Fehlertext mit Fehlertabelle korrigieren — Lösungen:
 
@@ -157,15 +166,15 @@ Die Stationenarbeit umfasst **sechs Stationen**: fünf Übungsstationen zu den e
 
 ## 5. Lösungen zu Station 4 — Auslautverhärtung
 
-**Strategien aus „Der Satz der Woche": Verlängern bei b/p, d/t, g/k. Einzahl bilden. (Beispiel aus dem Arbeitsblatt: das Pferd, die Pferde — Wald → die Wälder.)**
+**Strategien aus „Der Satz der Woche": Verlängern bei b/p, d/t, g/k. Einzahl bilden.**
 
-**a) — Ebene *:** Verlängern — Strategie erklären (Schreibweise–Erklärung–Strategie):
+**a) — Ebene *:** Schreibweise erklären (Schreibweise–Erklärung–Strategie) — Lösungen:
 
 | Wort | Erklärung | Strategie |
 |---|---|---|
-| Wald | Sagt man Wälder, hört man das d. | Verlängern bei b/p, d/t, g/k |
-| Tag | Sagt man Tage, hört man das g. | Verlängern bei b/p, d/t, g/k |
-| Pferd | Sagt man Pferde, hört man das d. | Verlängern bei b/p, d/t, g/k |
+| Hund | Sagt man Hunde, hört man das d. | Verlängern bei b/p, d/t, g/k |
+| Kleid | Sagt man Kleider, hört man das d. | Verlängern bei b/p, d/t, g/k |
+| klug | Sagt man kluge, hört man das g. | Verlängern bei b/p, d/t, g/k |
 
 **Regel:** Am Wortende schreibt man b, d, g, obwohl man p, t, k spricht. Man **verlängert** das Wort (mit -e oder -en) oder **bildet die Einzahl** — dann hört man den echten Laut.
 
@@ -244,41 +253,41 @@ Die Stationenarbeit umfasst **sechs Stationen**: fünf Übungsstationen zu den e
 
 **a) — Ebene *:** Die „Satz der Woche"-Aufgabe (Methode „Der 5. Satz der Woche") — Musterlösung:
 
-**Schritt 2 — falsche Schreibweisen:** zus ammen → zusammen • ant wortet → antwortet • Geburt stag → Geburtstag
+**Schritt 2 — falsche Schreibweisen:** zus ammen → zusammen • ant wortet → antwortet • ger ne → gerne • Geo grafie → Geografie
 
 **Schritt 5 — richtig aufgeschrieben:**
 
-> „Kommen wir zusammen in den Zoo?", fragt Emma.
-> Paul antwortet: „Das ist toll, aber ich habe leider vergessen, dass meine Mutter Geburtstag hat."
+> „Wollen wir zusammen Fußball spielen?", fragt Ben.
+> Emma antwortet: „Gerne, aber ich muss zuerst meine Geografieaufgaben machen."
 
-*(Schritt 3 — Markierung: wörtliche Rede: „Kommen wir zusammen in den Zoo?" und „Das ist toll, aber … hat." Begleitsätze: „fragt Emma", „Paul antwortet".)*
+*(Schritt 3 — Markierung: wörtliche Rede: „Wollen wir zusammen Fußball spielen?" und „Gerne, aber … machen." Begleitsätze: „fragt Ben", „Emma antwortet".)*
 
 **b) — Ebene *:** Diktat schreiben, vergleichen, Fehler markieren, Fehlertabelle ausfüllen (Methode „Der 6. Satz der Woche").
 
-**Diktatsatz:** „Die Klasse liest eine spannende Geschichte über ein wildes Pferd, das über die heiße Wiese rennt."
+**Diktatsatz:** „Die mutige Maus rennt über die heiße Wiese zum großen Haus am Wald, wo eine spannende Geschichte beginnt."
 
 **Fehlertabelle (Muster — so könnte eine ausgefüllte Tabelle aussehen):**
 
 | Groß- und Kleinschreibung | s-Schreibung | Doppelkonsonanten | Auslaute (b/p, d/t, g/k) |
 |---|---|---|---|
-| die klasse → die Klasse | heiße | spannend | das Pferd, die Pferde |
-| die geschichte → die Geschichte | | rennt | |
-| die wiese → die Wiese | | | |
+| die maus → die Maus | heiße | rennt | am Wald (die Wälder) |
+| die wiese → die Wiese | | spannende | |
+| das haus → das Haus | | beginnt | |
 
 **Auswertung:** „In welcher Kategorie hast du die meisten Fehler gemacht?" — hieran schließt die individuelle Übungsempfehlung an (z. B. noch einmal Station 3, 4 oder 5 der passenden Ebene).
 
 **c) — Ebene **:** Eigenen „Satz der Woche" schreiben — Bewertung: Der Satz enthält alle vier Wortarten; die Wortarten-Tabelle ist ausgefüllt; zu zwei Wörtern ist die Schreibweise mit Strategie erklärt (z. B. „Verlängern", „Nomen groß", „ss nach kurzem Vokal — Silben klatschen"); die drei Absichtsfehler sind sinnvoll gesetzt und werden vom Partner gefunden.
 
-**d) — Ebene ***:** Betonungsübung (Methode „Der 7. Satz der Woche") — Musterlösung für „Du kannst das schaffen.":
+**d) — Ebene ***:** Betonungsübung (Methode „Der 7. Satz der Woche") — Musterlösung für „Morgen fahren wir mit dem Bus zur Schule.":
 
 | Betonung | Besondere Bedeutung |
 |---|---|
-| **Du** kannst das schaffen. | Nur du, sonst niemand. |
-| Du kannst das **schaffen**. | Die Aufgabe wirst du auf jeden Fall schaffen können. |
-| Du kannst **das** schaffen. | Genau diese Aufgabe ist für dich lösbar. |
-| Du kannst das schaffen. *(Betonung auf „kannst")* | Es ist für dich machbar. |
+| **Morgen** fahren wir mit dem Bus zur Schule. | Nicht heute, sondern am nächsten Tag. |
+| Morgen fahren **wir** mit dem Bus zur Schule. | Wir und niemand anders. |
+| Morgen fahren wir **mit dem Bus** zur Schule. | Mit dem Bus — nicht mit dem Auto oder zu Fuß. |
+| Morgen fahren wir mit dem Bus **zur Schule**. | Genau dorthin — nicht woanders hin. |
 
-*(Die restlichen Satzauswahl-Vorschläge a–f aus dem Arbeitsblatt können zusätzlich verwendet werden.)*
+*(Die Satzauswahl a–f im Schülermaterial kann für die Partnerarbeit zusätzlich verwendet werden.)*
 
 ---
 

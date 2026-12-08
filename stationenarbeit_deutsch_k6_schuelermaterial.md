@@ -33,40 +33,39 @@ Trage ein, welche Aufgabe du an welcher Station bearbeitet hast. Nach der Selbst
 
 Lies den Satz und ordne die Wörter nach Wortarten:
 
-> **Die Klasse liest eine spannende Geschichte über ein wildes Pferd, das über die heiße Wiese rennt.**
+> **Der fleißige Gärtner pflanzt bunte Blumen in den schönen Garten.**
 
 | Nomen | Artikel | Verben | Adjektive |
 |---|---|---|---|
 | | | | |
 | | | | |
 | | | | |
-| | | | |
 
-**Tipp (wie im Arbeitsblatt):** Bei Nomen schreibst du den Artikel dazu (z. B. „Klasse (die), Einzahl"). Bei Verben gibst du die Grundform an (z. B. „liest (Grundform: lesen)").
+**Tipp (wie im Arbeitsblatt):** Bei Nomen schreibst du den Artikel dazu (z. B. „Gärtner (der), männlich, Einzahl"). Bei Verben gibst du die Grundform an (z. B. „pflanzt (Grundform: pflanzen)").
 
 ## Aufgabe 1b — * : Einzahl bilden
 
 Bilde von allen Nomen die Einzahl:
 
-> **Im Wald leben wilde Tiere, hohe Bäume, finstere Büsche, grüne Gräser, kleine Insekten und ein Einhorn.**
+> **Auf dem Bauernhof leben dicke Schweine, kleine Ferkel, weiße Schafe, freche Ziegen und ein treuer Hund.**
 
 | Mehrzahl | Artikel | Einzahl |
 |---|---|---|
-| die Einhörner | das | das Einhorn |
-| die Tiere | | |
-| die Bäume | | |
-| die Büsche | | |
-| die Gräser | | |
-| die Insekten | | |
+| die Schweine | | |
+| die Ferkel | | |
+| die Schafe | | |
+| die Ziegen | | |
+| die Hunde | | |
 
 ## Aufgabe 1c — ** : Wortarten in einem neuen Satz
 
 Lies den Satz und ordne alle Wörter nach Wortarten. Gib bei jedem Verb die Grundform und bei jedem Nomen Artikel, Einzahl und Geschlecht an:
 
-> **Der kleine Hund rennt schnell über die große Wiese und bellt laut.**
+> **Die mutige Feuerwehrfrau löscht das große Feuer und rettet die kleine Katze.**
 
 | Nomen | Artikel | Verben | Adjektive |
 |---|---|---|---|
+| | | | |
 | | | | |
 
 ## Aufgabe 1d — *** : Eigenen Satz bauen
@@ -91,15 +90,17 @@ Lies den Text und unterstreiche die **wörtliche Rede** rot und die **Begleitsä
 
 Setze einen passenden Begleitsatz hinter die wörtliche Rede. Achte auf das richtige Satzzeichen (Komma, Fragezeichen, Ausrufezeichen) und die Groß-/Kleinschreibung!
 
-1. „Es regnet heute den ganzen Tag." _______________
-2. „Wann kommt der nächste Zug?" _______________
-3. „Pass auf, wo du läufst!" _______________
+1. „Ich habe mein Fahrradschloss verloren." _______________
+2. „Wann beginnt der Film?" _______________
+3. „Hilf mir bitte beim Aufräumen!" _______________
 
-## Aufgabe 2c — ** : Satzzeichen ergänzen und Satz richtig aufschreiben
+## Aufgabe 2c — ** : Satzzeichen ergänzen und Sätze richtig aufschreiben
 
-1. „Ich habe meine Hausaufgaben schon gemacht" sagt Lisa
-2. „kommst du mit in den Schwimmbad" fragt Tim
-3. Der Lehrer erklärt „morgen schreiben wir eineProbe" *(Achtung: Auch die Rechtschreibung ist hier falsch — streiche durch und schreibe richtig ab!)*
+*(Methode „Satz der Woche": Streiche falsche Schreibweisen durch, ergänze die Satzschlusszeichen und die Zeichen für die wörtliche Rede und schreibe die Sätze richtig auf.)*
+
+1. das wetter ist heute super ruft Jonas
+2. können wir einkaufen gehen fragt Lisa
+3. Papa erklärt am sonntag besuchen wir oma
 
 ## Aufgabe 2d — *** : Wörtliche → indirekte Rede
 
@@ -111,7 +112,7 @@ Schreibe die wörtliche Rede in indirekte Rede um. Benutze Konjunktiv (er habe, 
 
 ## Aufgabe 2e — *** : Eigener Dialog
 
-Schreibe einen Dialog zwischen **zwei Personen aus deiner Klasse** (mindestens sechs Sprechzeiten). Achte auf:
+Schreibe einen Dialog zwischen **zwei Personen deiner Klasse** (mindestens sechs Sprechzeiten). Achte auf:
 
 - korrekte Anführungszeichen
 - Begleitsätze vor, nach oder in der Mitte der wörtlichen Rede
@@ -128,15 +129,15 @@ Schreibe einen Dialog zwischen **zwei Personen aus deiner Klasse** (mindestens s
 
 Erkläre die Schreibweise in der Tabelle — mit Erklärung und Strategie:
 
-> **Am Sonntag fuhr die Familie mit dem Fahrrad in den Wald.**
+> **In der Schule lernen die Kinder jeden Tag Neues.**
 
 | Schreibweise | Erklärung | Strategie |
 |---|---|---|
-| Am | | |
-| Sonntag | | |
-| Familie | | |
-| Fahrrad | | |
-| Wald | | |
+| In | | |
+| der | | |
+| Schule | | |
+| lernen | | |
+| Kinder | | |
 
 ## Aufgabe 3b — * : Groß oder klein?
 
@@ -182,15 +183,15 @@ Der Text enthält **zehn Fehler** in der Groß-/Kleinschreibung. Verbessere sie 
 
 # Station 4 — Auslautverhärtung 🔤
 
-**Deine Strategien:** Verlängern bei b/p, d/t, g/k. Einzahl bilden. *(Beispiel aus dem Arbeitsblatt: das Pferd, die Pferde — Wald → die Wälder)*
+**Deine Strategien:** Verlängern bei b/p, d/t, g/k. Einzahl bilden.
 
 ## Aufgabe 4a — * : Schreibweise erklären (wie im Arbeitsblatt)
 
 | Schreibweise | Erklärung | Strategie |
 |---|---|---|
-| Wald | Sagt man Wälder, hört man das d. | Verlängern bei b/p, d/t, g/k |
-| Tag | | |
-| Pferd | | |
+| Hund | Sagt man Hunde, hört man das d. | Verlängern bei b/p, d/t, g/k |
+| Kleid | | |
+| klug | | |
 
 Schreibe die Regel auf: _________________________
 
@@ -277,9 +278,9 @@ Setze s, ss oder ß ein und begründe mit der Regel:
 
 *(Genau wie im Arbeitsblatt „Der 5. Satz der Woche" — arbeite die Schritte in dieser Reihenfolge ab!)*
 
-> kommen wir zus ammen in den Zoo fragt Emma
-> Paul ant wortet Das ist toll aber ich habe leider
-> vergessen dass meine Mutter Geburt stag hat
+> wollen wir zus ammen fußball spielen fragt Ben
+> Emma ant wortet ger ne aber ich muss zuerst meine
+> Geo grafie aufgaben machen
 
 1. **Lies** den Satz.
 2. **Streiche** die falschen Schreibweisen durch.
@@ -332,13 +333,14 @@ Schreibe einen eigenen Satz (mindestens acht Wörter) und biete ihn als Diktat a
 1. **Spreche** den Satz, indem du jeweils den unterstrichenen Teil betonst.
 2. **Schreibe** auf, was jeweils durch die Betonung deutlich wird.
 
-> **Du kannst das schaffen.**
+> **Morgen** fahren wir mit dem Bus zur Schule.
 
 | Betonung | Besondere Bedeutung |
 |---|---|
-| **Du** kannst das schaffen. | |
-| Du kannst **das** schaffen. | |
-| Du kannst das **schaffen**. | |
+| **Morgen** fahren wir mit dem Bus zur Schule. | |
+| Morgen fahren **wir** mit dem Bus zur Schule. | |
+| Morgen fahren wir **mit dem Bus** zur Schule. | |
+| Morgen fahren wir mit dem Bus **zur Schule**. | |
 
 3. **Wähle** einen der Sätze aus und mache die Übung mit deinem Partner/deiner Partnerin:
 
